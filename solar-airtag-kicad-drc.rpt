@@ -1,0 +1,25 @@
+** Drc report for solar-airtag-kicad.kicad_pcb **
+** Created on 2026-10-27T20:13:02 **
+** Report includes: Errors, Warnings **
+
+** Found 2 DRC violations **
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.4000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(151.2500 mm, 82.0000 mm): PCB text 'CLK-DIO-RST' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(168.7500 mm, 100.0000 mm): PCB text 'Pranjal Gupta' on B.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Solder mask aperture bridges items with different nets
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
